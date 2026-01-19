@@ -1,0 +1,326 @@
+body {
+  font-family: 'Poppins', sans-serif;
+  background: #ffffff;
+  margin: 0;
+}
+
+.calendar-wrapper {
+  padding: 24px;
+}
+
+/* FullCalendar tweaks */
+.fc {
+  --fc-border-color: #e6e8f0;
+  --fc-today-bg-color: transparent;
+}
+
+.fc-toolbar {
+  padding: 16px 0;
+  margin-bottom: 20px !important;
+}
+
+.fc-toolbar-title {
+  font-size: 14px;
+  font-weight: 500;
+  color: #111827;
+  margin-left: 16px;
+}
+
+.fc-toolbar-chunk {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+/* Today button */
+.fc-today-button {
+  background: #ffffff !important;
+  color: #374151 !important;
+  border: 1px solid #e5e7eb !important;
+  border-radius: 8px !important;
+  padding: 6px 14px !important;
+  font-size: 14px !important;
+  font-weight: 500 !important;
+  text-transform: capitalize !important;
+  box-shadow: 0 1px 2px rgba(0,0,0,0.05) !important;
+}
+
+.fc-today-button:hover {
+  background: #f9fafb !important;
+  border-color: #d1d5db !important;
+}
+
+.fc-today-button:disabled {
+  opacity: 0.5;
+}
+
+/* Navigation buttons */
+.fc-prev-button,
+.fc-next-button {
+  background: #ffffff !important;
+  color: #374151 !important;
+  border: 1px solid #e5e7eb !important;
+  border-radius: 8px !important;
+  padding: 6px 10px !important;
+  font-size: 14px !important;
+  box-shadow: 0 1px 2px rgba(0,0,0,0.05) !important;
+}
+
+.fc-prev-button{
+    margin-right: 4px !important;
+}
+
+.fc-prev-button:hover,
+.fc-next-button:hover {
+  background: #f9fafb !important;
+  border-color: #d1d5db !important;
+}
+
+/* Custom filter buttons */
+.fc-confirmedFilter-button,
+.fc-weeklyFilter-button,
+.fc-singleFilter-button {
+  background: #ffffff !important;
+  color: #374151 !important;
+  border: 1px solid #e5e7eb !important;
+  border-radius: 8px !important;
+  padding: 6px 12px !important;
+  font-size: 13px !important;
+  font-weight: 400 !important;
+  margin-left: 8px !important;
+  box-shadow: 0 1px 2px rgba(0,0,0,0.05) !important;
+  text-transform: none !important;
+}
+
+.fc-confirmedFilter-button:hover,
+.fc-weeklyFilter-button:hover,
+.fc-singleFilter-button:hover {
+  background: #f9fafb !important;
+  border-color: #d1d5db !important;
+}
+
+/* Make confirmed button appear selected by default */
+.fc-confirmedFilter-button {
+  background: #f0f9ff !important;
+  border-color: #3b82f6 !important;
+  color: #3b82f6 !important;
+}
+
+.fc-timegrid-slot-label {
+  color: #6b7280;
+  font-size: 13px;
+}
+
+.fc-col-header-cell {
+  font-weight: 500;
+  color: #374151;
+  height: 60px;
+  vertical-align: middle;
+  text-align: center !important;
+}
+
+.fc-col-header-cell-cushion {
+  display: flex !important;
+  align-items: center !important;
+  justify-content: center !important;
+  padding: 16px 0 !important;
+  text-align: center !important;
+  width: 100% !important;
+}
+
+.fc-scrollgrid-sync-inner {
+  display: flex !important;
+  align-items: center !important;
+  justify-content: center !important;
+  text-align: center !important;
+}
+
+/* Add GMT to the time axis header */
+.fc-timegrid-axis-frame {
+  position: relative;
+}
+
+.fc-col-header .fc-timegrid-axis {
+  display: flex !important;
+  align-items: center;
+  justify-content: center;
+  height: 100%;
+}
+
+.fc-col-header .fc-timegrid-axis::before {
+  content: 'GMT+5';
+  font-size: 12px;
+  color: #6b7280;
+  font-weight: 400;
+}
+
+.fc-event {
+  background: #eaf1ff;
+  border: 1px solid #3b82f6;
+  border-radius: 8px;
+  padding: 6px;
+  cursor: pointer;
+}
+
+.fc-event-title {
+  font-size: 13px;
+  font-weight: 500;
+  color: #111827;
+}
+
+.fc-timegrid-slot {
+  height: 3.5em !important;
+}
+
+.fc-timegrid-axis {
+  font-size: 13px;
+}
+
+.fc-timegrid-event {
+  padding: 8px;
+}
+
+
+/* Event content */
+.event-card {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: 4px;
+  padding: 4px;
+  position: relative;
+  font-family: 'Poppins', sans-serif;
+  width: 100%;
+  height: 100%;
+  overflow: hidden;
+  box-sizing: border-box;
+}
+
+.fc-timegrid-event {
+  padding: 6px !important;
+  overflow: hidden !important;
+}
+
+.fc-timegrid-event-harness {
+  overflow: hidden !important;
+}
+
+.event-avatar {
+  width: 28px;
+  height: 28px;
+  border-radius: 20%;
+  object-fit: cover;
+  flex-shrink: 0;
+  margin-bottom: 4px;
+}
+
+.event-time {
+  color: #000;
+  font-size: 12px;
+  font-weight: 400;
+  line-height: 1.1;
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  width: calc(100% - 20px);
+}
+
+.event-name {
+  color: #111827;
+  font-size: 13px;
+  font-weight: 600;
+  line-height: 1.2;
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  width: calc(100% - 20px);
+}
+
+.event-icon {
+  position: absolute;
+  top: 6px;
+  right: 6px;
+  color: #000;
+  stroke: #000;
+  flex-shrink: 0;
+  width: 20px;
+  height: 20px;
+}
+
+/* Adjust for short events */
+.fc-timegrid-event-short .event-card {
+  gap: 2px;
+}
+
+.fc-timegrid-event-short .event-avatar {
+  width: 20px;
+  height: 20px;
+}
+
+.fc-timegrid-event-short .event-time {
+  font-size: 10px;
+}
+
+.fc-timegrid-event-short .event-name {
+  font-size: 11px;
+}
+
+/* Context Menu */
+.event-menu {
+  position: absolute;
+  display: none;
+  background: #fff;
+  border-radius: 4px;
+  box-shadow: 0 4px 20px rgba(0, 0, 0, 0.15);
+  padding: 4px;
+  min-width: 240px;
+  z-index: 9999;
+  border: 1px solid #e5e7eb;
+}
+
+.menu-item {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  padding: 12px 14px;
+  font-size: 14px;
+  cursor: pointer;
+  border-radius: 4px;
+  color: #000;
+  font-weight: 400;
+  border: 2px solid transparent;
+  transition: all 0.15s ease;
+}
+
+.menu-item svg {
+  width: 20px;
+  height: 20px;
+  flex-shrink: 0;
+  color: #000;
+  stroke: currentColor;
+}
+
+.menu-item span {
+  flex: 1;
+}
+
+.menu-item:hover {
+  background: #f9fafb;
+}
+
+.menu-item.active {
+  border: 2px solid #3b82f6;
+  background: #ffffff;
+}
+
+.menu-item.active svg {
+  color: #3b82f6;
+}
+
+.menu-item.danger {
+  color: #dc2626;
+}
+
+.menu-item.danger svg {
+  color: #dc2626;
+}
